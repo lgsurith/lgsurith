@@ -5,9 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=lgsurith&theme=radical" alt="lgsurith" /></a> </p>
 
-- 🌱 I’m currently learning **Springboot , Advance DSA Topics**
-
-- 💬 Ask me about **Blockchain , Quant , Problem solving (Optimisation)**
+- 🌱 I’m currently learning about **Memory Layers , Agentic Orchestration**
 
 - 📫 How to reach me **surithcodes204@gmail.com**
 
