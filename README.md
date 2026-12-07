@@ -1,28 +1,63 @@
-<h1 align="center">Hi 👋, I'm Surith</h1>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lgsurith&label=Profile%20views&color=0e75b6&style=flat" alt="lgsurith" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=lgsurith&theme=radical" alt="lgsurith" /></a> </p>
-
-- 🌱 I’m currently learning about **Memory Layers , Agentic Orchestration**
-
-- 📫 How to reach me **surithcodes204@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/lgsurith" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="lgsurith" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/surithlg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="surithlg" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/batman_204" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="batman_204" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/lgsurith" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="lgsurith" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Surith — halftone dunes under an Arrakis sun" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://twitter.com/lgsurith"><img src="https://img.shields.io/badge/X-lgsurith-140d08?style=flat-square&logo=x&logoColor=f4dcb4&labelColor=d9762b" /></a>
+  <a href="https://linkedin.com/in/surithlg"><img src="https://img.shields.io/badge/LinkedIn-surithlg-140d08?style=flat-square&logo=linkedin&logoColor=f4dcb4&labelColor=d9762b" /></a>
+  <a href="mailto:surithcodes204@gmail.com"><img src="https://img.shields.io/badge/Mail-surithcodes204-140d08?style=flat-square&logo=gmail&logoColor=f4dcb4&labelColor=d9762b" /></a>
+  <a href="https://codeforces.com/profile/batman_204"><img src="https://img.shields.io/badge/Codeforces-batman__204-140d08?style=flat-square&logo=codeforces&logoColor=f4dcb4&labelColor=d9762b" /></a>
+  <a href="https://leetcode.com/lgsurith"><img src="https://img.shields.io/badge/LeetCode-lgsurith-140d08?style=flat-square&logo=leetcode&logoColor=f4dcb4&labelColor=d9762b" /></a>
+  <img src="https://komarev.com/ghpvc/?username=lgsurith&label=travellers&color=d9762b&style=flat-square" />
+</p>
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lgsurith&theme=chartreuse_dark)
+### `> dossier`
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lgsurith&theme=chartreuse_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lgsurith&theme=chartreuse_dark)
+```yaml
+name:        Surith
+house:       lgsurith
+focus:       [memory layers, agentic orchestration, multi-agent systems]
+currently:   giving agents memory that outlives the context window
+also:        competitive programming · computer vision · shipping web apps
+creed:       "I must not fear. Fear is the mind-killer."
+```
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=lgsurith&theme=chartreuse_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lgsurith&theme=chartreuse_dark&utcOffset=8)
+<img src="./assets/divider.svg" width="100%" />
+
+### `> expeditions`
+
+<!-- Point each link at the real repo URL and fill in the descriptions. -->
+| | Project | What it does |
+|:-:|:--|:--|
+| 🜂 | **[HealthPilot Agents](https://github.com/lgsurith)** | Multi-agent orchestration for health workflows |
+| 🜄 | **[Mino](https://github.com/lgsurith)** | _one-line description_ |
+| 🜁 | **[Memory Layers](https://github.com/lgsurith)** | _research notes / experiments on long-term agent memory_ |
+
+<img src="./assets/divider.svg" width="100%" />
+
+### `> arsenal`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,react,nodejs,aws,docker,opencv,figma,git&theme=dark&perline=12" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" />
+
+### `> spice ledger`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lgsurith&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=140d08&title_color=e0975a&text_color=f4dcb4&icon_color=d9762b&ring_color=d9762b" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lgsurith&layout=compact&langs_count=8&hide_border=true&bg_color=140d08&title_color=e0975a&text_color=f4dcb4" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=lgsurith&hide_border=true&background=140d08&ring=d9762b&fire=e0975a&currStrNum=f4dcb4&sideNums=f4dcb4&currStrLabel=e0975a&sideLabels=e0975a&dates=9c5a32&stroke=3c180c" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lgsurith&hide_border=true&bg_color=140d08&color=e0975a&line=d9762b&point=f4dcb4&area=true&area_color=d9762b&title_color=e0975a" />
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="halftone dunes with a passing sandworm" />
+</p>
